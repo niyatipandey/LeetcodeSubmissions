@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0451-sort-characters-by-frequency) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0451-sort-characters-by-frequency) |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0179-largest-number) |
 | [0224-basic-calculator](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/niyatipandey/LeetcodeSubmissions/tree/master/0394-decode-string) |
