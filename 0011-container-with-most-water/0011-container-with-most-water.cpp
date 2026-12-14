@@ -1,22 +1,23 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-        int n = height.size();
         int left = 0;
-        int right = n-1;
-        int maxArea = INT_MIN;
+        int right = height.size()-1;
+
+        int maxAreaContainer = INT_MIN;
 
         while(left < right){
             if(height[left] < height[right]){
-                int area = (right-left) * height[left];
-                maxArea = max(maxArea, area);
+                int area = height[left] * (right-left);
+                maxAreaContainer = max(maxAreaContainer ,area );
                 left++;
             }else{
-                int area = (right-left)*height[right];
-                maxArea = max(maxArea,area);
+                int area = height[right] * (right-left);
+                maxAreaContainer = max(maxAreaContainer ,area );
                 right--;
             }
         }
-        return maxArea;
+        return maxAreaContainer;
+
     }
 };
